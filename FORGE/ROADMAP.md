@@ -46,7 +46,11 @@ Regla: antes de empezar una idea nueva, la anterior tiene que estar terminada **
 
 ## Orden recomendado
 
-1. Nivel 1 (tú, guiado) + usar la app una semana.
-2. Aviso del timer con pantalla bloqueada.
-3. Sensación por serie → Sugerencias de peso.
-4. Lo siguiente lo decide lo que te estorbe en el gym, no esta lista.
+Prioridad = fricciones reales que Diego vivió entrenando (15 dic 2026):
+
+1. **Configurar el timer** — Nivel 1 (duración por defecto en código). Nota: la barra del timer ya tiene −15/+15 y recuerda el valor.
+2. **Timer con pantalla bloqueada** — Nivel 2 (notificación local).
+3. **Series de calentamiento** — Nivel 2 (tipo de serie; no cuentan para récords ni volumen).
+4. **Dominadas / asistidos** — Nivel 3 (falta decidir cómo registrarlas).
+5. Después: sensación por serie → sugerencias de peso.
+6. Lo demás espera hasta que vuelva a ser una fricción real.
